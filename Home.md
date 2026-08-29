@@ -1,1 +1,0 @@
-Welcome to the proyecto_final_MiniSoul2D_santiago_llarull wiki!
